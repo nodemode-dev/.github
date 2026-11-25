@@ -3,7 +3,20 @@
 Living log of all comment content, explainers, rationale, TODOs and removed code for the scripts and the workflow in this repository. The source files stay comment-free; everything they would have said lives here, indexed. Read this first, then edit code surgically.
 
 Current build version: none (this repository has no version)
-Last updated: 2026-11-25 · the page lists the 32 apps the site shows as available: the three of the 25 November launch are FormNET, FormSlot and FormSubstrate, and the rows for FormRig, FormCraft and FormPromo are gone until those apps are out
+Last updated: 2026-11-25, for 28 November · the page lists 35 apps: the 32 that are out and the three of the 28 November launch (FormPromo, FormCraft, FormRig)
+
+### profile/README.md · three rows for the launch of 28 November, written three days before
+- refers-to: profile/README.md (between `apps:start` and `apps:end`, and the licence sentence); scripts/apps_table.py (not changed)
+- kind: change
+- logged: 2026-11-25
+- status: must not reach `main` before the launch, 28 November at noon Eastern
+
+FormPromo, FormRig and FormCraft come out on 28 November (formcompiler 0.23.0's changelog). Their rows left the page on 25 November, when they had been put there three days early; this puts them back for their own day.
+
+- Order: FormPromo after FormSculpt, FormCraft after FormCAD, FormRig after FormMorpheus. The site's apps page does not name the three before the launch, so on the day compare the table with formai.studio/apps and move a row if the page places it elsewhere.
+- Text: each app's `catalog.summary` in formcompiler's registry (0.23.0), without its last full stop.
+- Links: `formai.studio/formpromo/`, `/formcraft/` and `/formrig/`, from each app's catalogue id. These pages do not answer before the launch, so the paths are not checked.
+- Licence sentence: FormPromo is GPL-3.0-only in the registry and is named last; FormRig and FormCraft are Apache-2.0. The three repositories are private on 25 November, so their LICENSE files were not read.
 
 ### profile/README.md · the 25 November launch was FormNET, FormSlot and FormSubstrate; the three wrong rows are replaced
 - refers-to: profile/README.md (between `apps:start` and `apps:end`, and the licence sentence); scripts/apps_table.py (not changed)
