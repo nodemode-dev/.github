@@ -10,7 +10,7 @@
 
 **Form** **A**lternative **I**nterfaces · `FormAI` - free, open source alternative platforms inspired by closed/gated/subscription-based apps, from NodeAgentc, Inc. Also, check out [NodeMode](https://www.nodemode.ai), our cloud-hosted enterprise platform.
 
-Each Form app runs on your own computer: your files stay on your machine. Many of them can also be driven by an AI agent through an MCP when you want that [any app with an internal MCP also contains multiple skills tied to it's build], but work fine without AI as well. In addition, we've created [Form.ext](https://formai.studio/formext/) and [Form.ext Registry](https://https://github.com/nodemode-dev/form.ext-registry) to add them to the official suite of extensions available for everyone to use which can been seen [here](https://formai.studio/extensions/) as well as the extensions section in [FormPortal](https://formai.studio/formportal/).
+Each Form app runs on your own computer: your files stay on your machine. Many of them can also be driven by an AI agent through an MCP when you want that [any app with an internal MCP also contains multiple skills tied to it's build], but work fine without AI as well. In addition, we've created [Form.ext](https://formai.studio/formext/) and [Form.ext Registry](https://github.com/nodemode-dev/form.ext-registry) to add them to the official suite of extensions available for everyone to use which can been seen [here](https://formai.studio/extensions/) as well as the extensions section in [FormPortal](https://formai.studio/formportal/).
 
 ## Get the apps
 
@@ -43,10 +43,13 @@ Download from **[formai.studio](https://formai.studio/apps/)**. Every release is
 | [FormTray](https://formai.studio/formtray/) | One dock icon for every FormAI app: switch, launch and arrange the family |
 | [Form.ext](https://formai.studio/formext/) | The extension studio: start from a working project, preview it in a simulated app, check it against the contract, then run, sign and publish it |
 | [FormSculpt](https://formai.studio/formsculpt/) | 3D sculpting and modeling, with a Rust engine and a command set agents can drive |
+| [FormPromo](https://formai.studio/formpromo/) | Promo films from your own media, style and sourced claims |
 | [FormNET](https://formai.studio/formnet/) | The network tab for the whole computer: what websites, apps and the machine actually send |
 | [FormCAD](https://formai.studio/formcad/) | CAD studio: 2D drafting, parametric parts, NURBS surfaces and automation on OpenCascade |
+| [FormCraft](https://formai.studio/formcraft/) | Images, video, audio, 3D and worlds from models you choose, on your own keys and your own computer |
 | [FormFabric](https://formai.studio/formfabric/) | Garment pattern design and cloth simulation: draw patterns, sew, drape and export |
 | [FormMorpheus](https://formai.studio/formmorpheus/) | Animation studio: draw frame by frame, keyframe or perform live on a timeline |
+| [FormRig](https://formai.studio/formrig/) | Character rigging: skeleton, skin, controls, face and retargeting from any mesh |
 | [FormSlot](https://formai.studio/formslot/) | Codebase memory for coding agents: what is built, where it lives and the rules it follows |
 | [FormTools](https://formai.studio/formtools/) | Viewers for almost any file, batch image tools, 3D viewing and desktop utilities in one window |
 | [FormSubstrate](https://formai.studio/formsubstrate/) | A code and text editor that runs Claude Code agents, each in its own git worktree |
@@ -58,7 +61,7 @@ More apps are on the way; [formai.studio/apps](https://formai.studio/apps/) show
 ## Licences
 
 <!-- licences:start -->
-Every repository states its own licence. Most apps are Apache-2.0; FormPortal, FormMCP, FormSkills, Form.ext, FormPublisher, FormSlot and FormSubstrate are GPL-3.0-only.
+Every repository states its own licence. Most apps are Apache-2.0; FormPortal, FormMCP, FormSkills, Form.ext, FormPublisher, FormSlot, FormSubstrate and FormPromo are GPL-3.0-only.
 <!-- licences:end -->
 
 ## Help and contributing
