@@ -33,7 +33,7 @@ Download from **[formai.studio](https://formai.studio/apps/)**. Every release is
 | [FormDeck](https://formai.studio/formdeck/) | Presentations: build slides, present and export |
 | [FormSurface](https://formai.studio/formsurface/) | Paint textures and materials straight onto 3D models |
 | [FormWeb](https://formai.studio/formweb/) | Design and publish web pages visually |
-| [FormMCP](https://formai.studio/formmcp/) | One MCP server that shows agents every FormAI app and loads an app's own tools only when a task needs it |
+| [FormMCP](https://formai.studio/formmcp/) | One MCP server that shows agents every FormAI app and loads an app's own tools only when a task needs |
 | [FormSkills](https://formai.studio/formskills/) | The FormAI apps' released skills: read, download, keep your own edits and install them into your agent |
 | [FormAT](https://formai.studio/format/) | A chat and agent workspace for the Claude API, with a terminal, artifacts and documents |
 | [FormCel](https://formai.studio/formcel/) | Spreadsheets on your own machine, with Excel files in and out |
