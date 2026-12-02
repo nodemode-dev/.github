@@ -48,7 +48,7 @@ FAMILY = {
 
 def test_only_public_live_apps_with_safe_slugs_are_listed():
     rows = apps_table.table(FAMILY)
-    assert "[FormCut](https://formai.studio/formcut/) | Video editing: cut and export |" in rows
+    assert "[FormCut](https://formai.tools/formcut/) | Video editing: cut and export |" in rows
     assert "FormTxt" not in rows
     assert "Evil" not in rows
 
@@ -82,7 +82,7 @@ def test_nothing_about_a_private_app_is_written():
 
 def test_links_to_the_site_use_the_machine_id_not_the_repository_name():
     rows = apps_table.table(FAMILY)
-    assert "[FormDeck](https://formai.studio/formslide/) |" in rows
+    assert "[FormDeck](https://formai.tools/formslide/) |" in rows
     assert "formdeck" not in rows
 
 
@@ -96,7 +96,7 @@ def test_rows_are_sorted_by_name_whatever_the_order_of_the_spec():
 def test_summaries_cannot_break_the_table_or_inject_markup():
     rows = apps_table.table(FAMILY)
     line = next(r for r in rows.splitlines() if "Form.md" in r)
-    assert line == "| [Form.md](https://formai.studio/formmd/) | Notes docs x(y) b |"
+    assert line == "| [Form.md](https://formai.tools/formmd/) | Notes docs x(y) b |"
 
 
 def test_replace_keeps_everything_outside_the_markers():
