@@ -3,7 +3,26 @@
 Living log of all comment content, explainers, rationale, TODOs and removed code for the scripts and the workflow in this repository. The source files stay comment-free; everything they would have said lives here, indexed. Read this first, then edit code surgically.
 
 Current build version: none (this repository has no version)
-Last updated: 2026-11-25, for 28 November · the page lists 35 apps: the 32 that are out and the three of the 28 November launch (FormPromo, FormCraft, FormRig)
+Last updated: 2026-12-01 · the page lists 38 apps, the three of the 1 December launch (FormREC, FormLedger, FormCite) added, and every site link is on formai.tools
+
+### profile/README.md and apps_table.py · formai.tools is the main site
+- refers-to: profile/README.md (the opening paragraph, Get the apps, the table, the coming-next line, Support the work); scripts/apps_table.py :: SITE; tests/test_apps_table.py (three expected rows)
+- kind: change
+- logged: 2026-12-01
+
+The owner made formai.tools the main domain on 1 December (the site's #98); formai.studio stays a full mirror served by the same service, so its old links keep working. Every site link on the page now names formai.tools, and the generator's `SITE` does too, so a future regeneration writes the same links. Each of the 42 distinct formai.tools addresses on the page (45 links) answered 200 on 1 December. Left on purpose: support@formai.studio (the mail addresses did not move) and the raw.githubusercontent.com wordmark addresses. The three test rows that pinned the old origin expect the new one; `pytest -q tests` passes, 16 tests.
+
+### profile/README.md · three rows for the launch of 1 December
+- refers-to: profile/README.md (between `apps:start` and `apps:end`, and the licence sentence)
+- kind: change
+- logged: 2026-12-01
+
+FormREC, FormLedger and FormCite came out on 1 December (Group 8; formcompiler 0.26.0 registered them).
+
+- Order: the three follow FormPublisher in the order of the site's 1 December group: FormREC, FormLedger, FormCite.
+- Text: each app's `catalog.summary` in formcompiler's registry (main after #109), without its last full stop.
+- Links: `/formrec/`, `/formledger/` and `/formcite/`, from each app's catalogue id; all three answered 200 on formai.tools and formai.studio on 1 December.
+- Licence sentence: FormCite is GPL-3.0-only (its LICENSE, package.json and Cargo.toml) and is named last; FormREC and FormLedger are Apache-2.0 (their LICENSE files).
 
 ### profile/README.md · three rows for the launch of 28 November, written three days before
 - refers-to: profile/README.md (between `apps:start` and `apps:end`, and the licence sentence); scripts/apps_table.py (not changed)
