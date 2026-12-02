@@ -3,7 +3,14 @@
 Living log of all comment content, explainers, rationale, TODOs and removed code for the scripts and the workflow in this repository. The source files stay comment-free; everything they would have said lives here, indexed. Read this first, then edit code surgically.
 
 Current build version: none (this repository has no version)
-Last updated: 2026-12-01 · the page lists 38 apps, the three of the 1 December launch (FormREC, FormLedger, FormCite) added, and every site link is on formai.tools
+Last updated: 2026-12-02 · the profile's wordmark is the one formai.tools shows on its home page
+
+### profile/formai-wordmark-black.png and formai-wordmark-white.png · the wordmark of formai.tools
+- refers-to: profile/formai-wordmark-black.png, profile/formai-wordmark-white.png; profile/README.md (the `picture` at the top, not changed)
+- kind: change
+- logged: 2026-12-02
+
+The two images now carry the wordmark the home page of formai.tools shows, `/media/brand/wordmarks/wordmark-2-1.svg` as it was served on 2 December. Each is that SVG drawn at its own size, 3741 by 879, as an RGBA PNG on a transparent background: one in pure black, one in pure white, the colour channels solid so no dark fringe shows on a dark page. The SVG is a single path with no background, so nothing had to be cut out. The names stay the same, so the README's `picture` (white for a dark theme, black otherwise, shown 420 wide) picks them up unchanged; the new mark is wider for its height than the old one, so at 420 wide it stands about 99 high instead of about 141.
 
 ### profile/README.md and apps_table.py · formai.tools is the main site
 - refers-to: profile/README.md (the opening paragraph, Get the apps, the table, the coming-next line, Support the work); scripts/apps_table.py :: SITE; tests/test_apps_table.py (three expected rows)
