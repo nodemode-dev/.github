@@ -54,6 +54,9 @@ Download from **[formai.studio](https://formai.studio/apps/)**. Every release is
 | [FormTools](https://formai.studio/formtools/) | Viewers for almost any file, batch image tools, 3D viewing and desktop utilities in one window |
 | [FormSubstrate](https://formai.studio/formsubstrate/) | A code and text editor that runs Claude Code agents, each in its own git worktree |
 | [FormPublisher](https://formai.studio/formpublisher/) | Open FormWeb sites, check every route, package them and prepare them for hosts |
+| [FormREC](https://formai.studio/formrec/) | Record any app, website or desktop: walkthroughs, podcasts and messages, by you or by an agent |
+| [FormLedger](https://formai.studio/formledger/) | Books for a small company: sales, purchases, payments and stock in one ledger |
+| [FormCite](https://formai.studio/formcite/) | A research library: collect sources, organize them and cite them from the app you write in |
 <!-- apps:end -->
 
 More apps are on the way; [formai.studio/apps](https://formai.studio/apps/) shows what is coming next.
@@ -61,7 +64,7 @@ More apps are on the way; [formai.studio/apps](https://formai.studio/apps/) show
 ## Licences
 
 <!-- licences:start -->
-Every repository states its own licence. Most apps are Apache-2.0; FormPortal, FormMCP, FormSkills, Form.ext, FormPublisher, FormSlot, FormSubstrate and FormPromo are GPL-3.0-only.
+Every repository states its own licence. Most apps are Apache-2.0; FormPortal, FormMCP, FormSkills, Form.ext, FormPublisher, FormSlot, FormSubstrate, FormPromo and FormCite are GPL-3.0-only.
 <!-- licences:end -->
 
 ## Help and contributing
