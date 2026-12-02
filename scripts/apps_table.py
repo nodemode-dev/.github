@@ -4,7 +4,7 @@ import re
 import sys
 from pathlib import Path
 
-SITE = "https://formai.studio"
+SITE = "https://formai.tools"
 FORMAT = "formai-family"
 FORMAT_VERSION = 1
 START = "<!-- apps:start -->"
