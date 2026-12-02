@@ -1,8 +1,8 @@
 <br>
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nodemode-dev/.github/main/profile/formai-wordmark-white.png">
-    <img alt="FormAI" src="https://raw.githubusercontent.com/nodemode-dev/.github/main/profile/formai-wordmark-black.png" width="420">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nodemode-dev/.github/main/profile/formai-wordmark-white-v2.png">
+    <img alt="FormAI" src="https://raw.githubusercontent.com/nodemode-dev/.github/main/profile/formai-wordmark-black-v2.png" width="420">
   </picture>
 </p>
 <sub>&nbsp;</sub>
