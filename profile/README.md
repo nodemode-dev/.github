@@ -57,6 +57,9 @@ Download from **[formai.tools](https://formai.tools/apps/)**. Every release is b
 | [FormREC](https://formai.tools/formrec/) | Recording for walkthroughs, podcasts, corporate messages and live feeds, by a person or by an agent |
 | [FormLedger](https://formai.tools/formledger/) | Books for a small company: sales, purchases, payments and stock as numbered documents that post to shared ledgers, local-first |
 | [FormCite](https://formai.tools/formcite/) | Reference library and citation formatting: import, organize and cite in any CSL style |
+| [FormBlocks](https://formai.tools/formblocks/) | Brick building on the open LDraw parts library: find parts, place and snap them in 3D, colour them and save LDraw files |
+| [FormChem](https://formai.tools/formchem/) | Structure drawing for molecules and reactions, with an MCP server so an agent draws in the same window you see |
+| [FormShot](https://formai.tools/formshot/) | 3D product rendering: open a model, dress its parts in materials, light it and watch a physically based picture converge |
 <!-- apps:end -->
 
 More apps are on the way; [formai.tools/apps](https://formai.tools/apps/) shows what is coming next.
