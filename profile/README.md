@@ -60,6 +60,9 @@ Download from **[formai.tools](https://formai.tools/apps/)**. Every release is b
 | [FormBlocks](https://formai.tools/formblocks/) | Brick building on the open LDraw parts library: find parts, place and snap them in 3D, colour them and save LDraw files |
 | [FormChem](https://formai.tools/formchem/) | Structure drawing for molecules and reactions, with an MCP server so an agent draws in the same window you see |
 | [FormShot](https://formai.tools/formshot/) | 3D product rendering: open a model, dress its parts in materials, light it and watch a physically based picture converge |
+| [FormDepth](https://formai.tools/formdepth/) | Depth maps, masks and 3D from pictures and video, made on your own computer |
+| [FormAvatar](https://formai.tools/formavatar/) | 2.5D character avatars made layer by layer in FormVis: rig, animate and give them a voice, on your own computer |
+| [FormSocial](https://formai.tools/formsocial/) | Social posts for your own accounts: write, review, voice and publish, from one self-hosted app |
 <!-- apps:end -->
 
 More apps are on the way; [formai.tools/apps](https://formai.tools/apps/) shows what is coming next.
@@ -67,7 +70,7 @@ More apps are on the way; [formai.tools/apps](https://formai.tools/apps/) shows 
 ## Licences
 
 <!-- licences:start -->
-Every repository states its own licence. Most apps are Apache-2.0; FormPortal, FormMCP, FormSkills, Form.ext, FormPublisher, FormSlot, FormSubstrate, FormPromo and FormCite are GPL-3.0-only.
+Every repository states its own licence. Most apps are Apache-2.0; FormPortal, FormMCP, FormSkills, Form.ext, FormPublisher, FormSlot, FormSubstrate, FormPromo, FormCite and FormSocial are GPL-3.0-only.
 <!-- licences:end -->
 
 ## Help and contributing
