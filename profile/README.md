@@ -63,6 +63,9 @@ Download from **[formai.tools](https://formai.tools/apps/)**. Every release is b
 | [FormDepth](https://formai.tools/formdepth/) | Depth maps, masks and 3D from pictures and video, made on your own computer |
 | [FormAvatar](https://formai.tools/formavatar/) | 2.5D character avatars made layer by layer in FormVis: rig, animate and give them a voice, on your own computer |
 | [FormSocial](https://formai.tools/formsocial/) | Social posts for your own accounts: write, review, voice and publish, from one self-hosted app |
+| [FormLingo](https://formai.tools/formlingo/) | Local first language learning and translator: lessons, review, speaking and an offline translator, no account |
+| [FormMark](https://formai.tools/formmark/) | The icon and font studio: draw icons and glyphs on one grid, keep a searchable library, build icon sets, icon fonts and OpenType fonts |
+| [FormAnything](https://formai.tools/formanything/) | App studio: start a Form app from a working template, specify it clean room, check it against the Form App Contract, build it and submit it |
 <!-- apps:end -->
 
 More apps are on the way; [formai.tools/apps](https://formai.tools/apps/) shows what is coming next.
@@ -70,7 +73,7 @@ More apps are on the way; [formai.tools/apps](https://formai.tools/apps/) shows 
 ## Licences
 
 <!-- licences:start -->
-Every repository states its own licence. Most apps are Apache-2.0; FormPortal, FormMCP, FormSkills, Form.ext, FormPublisher, FormSlot, FormSubstrate, FormPromo, FormCite and FormSocial are GPL-3.0-only.
+Every repository states its own licence. Most apps are Apache-2.0; FormPortal, FormMCP, FormSkills, Form.ext, FormPublisher, FormSlot, FormSubstrate, FormPromo, FormCite, FormSocial and FormAnything are GPL-3.0-only.
 <!-- licences:end -->
 
 ## Help and contributing
