@@ -5,6 +5,13 @@ Living log of all comment content, explainers, rationale, TODOs and removed code
 Current build version: none (this repository has no version)
 Last updated: 2026-12-02 · the profile's wordmark is the one formai.tools shows on its home page
 
+### apps_table.py · page names, page order, and what the workflow checks
+- refers-to: scripts/apps_table.py :: page, table; .github/workflows/apps-table.yml :: name
+- kind: fix
+- logged: 2026-12-25
+
+A row links to the app's `site` name, falling back to its id. Rows already on the page keep their order and new apps go at the end, so a run no longer re-sorts the table. The workflow is named for what it does, testing the script; it does not compare the page with the family file. This closes the two open items of 21 November.
+
 ### profile/formai-wordmark-black.png and formai-wordmark-white.png · the wordmark of formai.tools
 - refers-to: profile/formai-wordmark-black.png, profile/formai-wordmark-white.png; profile/README.md (the `picture` at the top, not changed)
 - kind: change
