@@ -80,7 +80,7 @@ def test_nothing_about_a_private_app_is_written():
         assert word not in out
 
 
-def test_links_to_the_site_use_the_machine_id_not_the_repository_name():
+def test_links_to_the_site_use_its_page_name_not_the_repository_name():
     rows = apps_table.table(FAMILY)
     assert "[FormDeck](https://formai.tools/formslide/) |" in rows
     assert "formdeck" not in rows
