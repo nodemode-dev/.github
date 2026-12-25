@@ -10,7 +10,7 @@
 
 **Form** **A**lternative **I**nterfaces · `FormAI` - free, open source alternative platforms inspired by closed/gated/subscription-based apps, from NodeAgentc, Inc. Also, releasing soon NodeMode, our cloud-hosted enterprise platform.
 
-Each Form app runs on your own computer: your files stay on your machine. Many of them can also be driven by an AI agent through an MCP when you want that [any app with an internal MCP also contains multiple skills tied to it's build], but work fine without AI as well. In addition, we've created [Form.ext](https://formai.tools/formext/) and [Form.ext Registry](https://github.com/nodemode-dev/form.ext-registry) to add them to the official suite of extensions available for everyone to use which can been seen [here](https://formai.tools/extensions/) as well as the extensions section in [FormPortal](https://formai.tools/formportal/).
+Each Form app runs on your own computer: your files stay on your machine. Many of them can also be driven by an AI agent through an MCP when you want that [any app with an internal MCP also contains multiple skills tied to its build], but work fine without AI as well. In addition, we've created [Form.ext](https://formai.tools/formext/) and [Form.ext Registry](https://github.com/nodemode-dev/form.ext-registry) to add them to the official suite of extensions available for everyone to use which can be seen [here](https://formai.tools/extensions/) as well as the extensions section in [FormPortal](https://formai.tools/formportal/).
 
 ## Get the apps
 
@@ -28,12 +28,12 @@ Download from **[formai.tools](https://formai.tools/apps/)**. Every release is b
 | [FormPath](https://formai.tools/formpath/) | Vector illustration: paths, shapes, type and artboards |
 | [FormVFX](https://formai.tools/formvfx/) | Motion graphics and visual effects on a layered timeline |
 | [FormEncoder](https://formai.tools/formencoder/) | Convert, compress and export media in batches, with presets |
-| [Form.md](https://formai.tools/formmd/) | Notes, docs and databases built on plain Markdown files |
+| [Form.md](https://formai.tools/formmd/) | Documents and databases in one Go binary with one SQLite file, self-hosted |
 | [FormDAM](https://formai.tools/formdam/) | A library for every photo, video and asset you keep |
 | [FormDeck](https://formai.tools/formdeck/) | Presentations: build slides, present and export |
 | [FormSurface](https://formai.tools/formsurface/) | Paint textures and materials straight onto 3D models |
 | [FormWeb](https://formai.tools/formweb/) | Design and publish web pages visually |
-| [FormMCP](https://formai.tools/formmcp/) | One MCP server that shows agents every FormAI app and loads an app's own tools only when a task needs |
+| [FormMCP](https://formai.tools/formmcp/) | One MCP connection from Claude Code, Codex, Cursor, Antigravity and Grok Build to every FormAI app |
 | [FormSkills](https://formai.tools/formskills/) | The FormAI apps' released skills: read, download, keep your own edits and install them into your agent |
 | [FormAT](https://formai.tools/format/) | A chat and agent workspace for the Claude API, with a terminal, artifacts and documents |
 | [FormCel](https://formai.tools/formcel/) | Spreadsheets on your own machine, with Excel files in and out |
