@@ -1,4 +1,4 @@
-name: Apps table
+name: Apps table script tests
 
 on:
   push:

@@ -21,10 +21,17 @@ def cell(text: str) -> str:
     return " ".join(flat.split()).rstrip(".")
 
 
-def table(family: dict) -> str:
+def page(app: dict) -> str:
+    site = str(app.get("site") or "")
+    return site if SLUG.match(site) else str(app["id"])
+
+
+def table(family: dict, readme: str = "") -> str:
     rows = ["| App | What it does |", "| --- | --- |"]
-    for app in shown(family):
-        slug = str(app["id"])
+    block = readme.partition(START)[2].partition(END)[0]
+    placed = {slug: i for i, slug in enumerate(re.findall(rf"\]\({re.escape(SITE)}/([^/)]+)/\)", block))}
+    for app in sorted(shown(family), key=lambda a: placed.get(page(a), len(placed))):
+        slug = page(app)
         name = cell(app.get("name", slug))
         rows.append(f"| [{name}]({SITE}/{slug}/) | {cell(app.get('summary', ''))} |")
     if len(rows) == 2:
@@ -93,7 +100,7 @@ def replace(readme: str, rows: str, start: str = START, end: str = END) -> str:
 
 
 def render(readme: str, family: dict) -> str:
-    return replace(replace(readme, table(family)), licences(family), LICENCE_START, LICENCE_END)
+    return replace(replace(readme, table(family, readme)), licences(family), LICENCE_START, LICENCE_END)
 
 
 def load_family(path: str) -> dict:
